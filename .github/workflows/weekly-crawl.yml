@@ -2,8 +2,8 @@ name: Weekly Crawl and Rank
 
 on:
   schedule:
-    # 매주 금요일 06:00 KST (UTC 21:00 목요일)
-    - cron: '23 21 * * 4'
+    # 매주 금요일 01:17 KST
+    - cron: '17 16 * * 4'
   
   # 수동 실행 가능
   workflow_dispatch:
